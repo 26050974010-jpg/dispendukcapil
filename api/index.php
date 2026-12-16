@@ -11,7 +11,7 @@ set_exception_handler(function ($ex) {
     exit;
 });
 // Sesuaikan jika MySQL kamu memakai password
-$pdo = new PDO('mysql:host=e7uun6.h.filess.io;port=3306;dbname=dispendukcapil_expectfish;charset=utf8mb4', 'dispendukcapil_expectfish', '10237a0fa7297ea0e9777b811dfa1237d5f83475', 
+$pdo = new PDO('mysql:host=e7uun6.h.filess.io;port=3306;dbname=dispendukcapil_expectfish;charset=utf8mb4', 'dispendukcapil_expectfish', '10237a0fa7297ea0e9777b811dfa1237d5f83475', [ 
 PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
     PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
 ]);
